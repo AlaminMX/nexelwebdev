@@ -144,7 +144,7 @@ const approachSteps = [
 ];
 
 /* ─── Tools Data ────────────────────────────────────── */
-const tools = ["ChatGPT", "Claude", "Manus AI", "v0.dev", "Firebase", "Replit"];
+const tools = ["ChatGPT", "Claude", "Manus AI", "v0.dev", "Supabase", "Replit", "Lovable", "Google AI Studio", "GitHub", "Gemini", "and more"];
 
 /* ═══════════════════════════════════════════════════════
    MAIN COMPONENT
@@ -204,12 +204,15 @@ const Index = () => {
 
         <div className="relative z-10 max-w-3xl mx-auto space-y-6">
           {/* Name + title */}
-          <div className="fade-up space-y-1">
-            <p className="text-xs font-semibold uppercase tracking-[0.22em] text-muted-foreground">
+          <div className="fade-up flex flex-col items-center text-center space-y-1.5">
+            <p className="text-4xl sm:text-5xl font-bold text-foreground tracking-tight">
               Muhammad
             </p>
-            <p className="text-sm font-medium text-muted-foreground">
-              AI Systems Architect &amp; Product Builder &nbsp;·&nbsp; Founder, Nexel
+            <p className="text-sm font-medium text-muted-foreground tracking-wide">
+              Founder · Nexel
+            </p>
+            <p className="text-sm text-muted-foreground">
+              AI Systems Architect &amp; Product Builder
             </p>
           </div>
 
@@ -251,8 +254,8 @@ const Index = () => {
         </div>
 
         {/* Scroll indicator */}
-        <div className="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-1.5 fade-up" style={{ transitionDelay: "0.5s" }}>
-          <span className="text-xs text-muted-foreground tracking-widest uppercase">Scroll</span>
+        <div className="absolute bottom-8 left-0 right-0 flex flex-col items-center gap-1.5 fade-up" style={{ transitionDelay: "0.5s" }}>
+          <span className="text-xs text-muted-foreground tracking-widest uppercase text-center w-full">Scroll</span>
           <div className="w-px h-8 bg-border" />
         </div>
       </section>
@@ -417,14 +420,23 @@ const Index = () => {
           </div>
 
           <StaggerGroup className="flex flex-wrap gap-3">
-            {tools.map((tool) => (
-              <div
-                key={tool}
-                className="fade-up-child border border-border px-5 py-2.5 text-sm font-medium text-foreground hover:border-foreground hover:bg-muted/30 transition-colors duration-200"
-              >
-                {tool}
-              </div>
-            ))}
+            {tools.map((tool) =>
+              tool === "and more" ? (
+                <div
+                  key={tool}
+                  className="fade-up-child border border-border/50 px-5 py-2.5 text-sm italic text-muted-foreground"
+                >
+                  {tool}
+                </div>
+              ) : (
+                <div
+                  key={tool}
+                  className="fade-up-child border border-border px-5 py-2.5 text-sm font-medium text-foreground hover:border-foreground hover:bg-muted/30 transition-colors duration-200"
+                >
+                  {tool}
+                </div>
+              )
+            )}
           </StaggerGroup>
 
           <div className="border-b border-border mt-16" />
@@ -477,7 +489,7 @@ const Index = () => {
 
           <div className="fade-up" style={{ transitionDelay: "0.15s" }}>
             <a
-              href="https://wa.me/2348000000000"
+              href="https://wa.me/2348091994767"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-block px-10 py-4 bg-foreground text-background text-sm font-semibold tracking-wide hover:opacity-85 transition-opacity duration-200"
